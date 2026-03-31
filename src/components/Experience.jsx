@@ -1,44 +1,45 @@
-import React from 'react'
-
 export default function Experience() {
   const experiences = [
     {
       company: 'ICBC',
       position: 'SSR Frontend Developer',
-      period: 'Noviembre 2022 - Actualidad',
-      description: 'Desarrollo de nuevas funcionalidades, corrección de errores, refactorización de servicios y componentes, conexión con API, mantenimiento frontend y aporte de mejoras técnicas para el banco digital YOY.',
-      technologies: ['Angular', 'TypeScript', 'API', 'Frontend Maintenance']
+      period: 'Nov 2022 — Actualidad',
+      description: 'Implementé nuevas funcionalidades y refactoricé componentes críticos del banco digital YOY. Integré APIs REST, optimicé el rendimiento de módulos existentes y colaboré en code reviews para mantener la calidad del código. Participé activamente en planificación de sprints y estimaciones técnicas.',
+      technologies: ['Angular', 'TypeScript', 'RxJS', 'REST APIs', 'NgRx']
     },
     {
       company: 'MOBYDIGITAL',
       position: 'Frontend Developer',
-      period: 'Abril 2022 - Actualidad',
-      description: 'Trabajo colaborativo en un dashboard para el área de Recursos Humanos y desarrollo en la página web corporativa de la consultora.',
-      technologies: ['React', 'Dashboard', 'Corporate Website']
+      period: 'Abr 2022 — Actualidad',
+      description: 'Desarrollé un dashboard interno para Recursos Humanos desde cero, implementando componentes reutilizables y gestión de estado. Mantuve y mejoré el sitio web corporativo de la consultora, optimizando la experiencia de usuario y la accesibilidad.',
+      technologies: ['React', 'JavaScript', 'Dashboard', 'Responsive Design']
     }
   ]
 
   return (
-    <section id="experience" className="experience container">
-      <h2 class="title-h2">Experiencia Laboral</h2>
-      <div className="experience-timeline">
-        {experiences.map((exp, index) => (
-          <div key={exp.company} className="experience-item">
-            <div className="experience-date">{exp.period}</div>
-            <div className="experience-content">
+    <section id="experience" className="section animate-section">
+      <div className="container">
+        <div className="section-header">
+          <h2 className="section-title">Experiencia laboral</h2>
+        </div>
+
+        <div className="experience-timeline">
+          {experiences.map((exp) => (
+            <article key={exp.company} className="experience-item">
+              <span className="experience-date">{exp.period}</span>
               <div className="experience-header">
-                <h3>{exp.position}</h3>
-                <span className="company-name">@ {exp.company}</span>
+                <h3 className="experience-title">{exp.position}</h3>
+                <span className="experience-company">@ {exp.company}</span>
               </div>
               <p className="experience-description">{exp.description}</p>
-              <div className="tech-tags">
+              <div className="experience-tags">
                 {exp.technologies.map((tech) => (
-                  <span key={tech} className="tech-tag">{tech}</span>
+                  <span key={tech} className="tag">{tech}</span>
                 ))}
               </div>
-            </div>
-          </div>
-        ))}
+            </article>
+          ))}
+        </div>
       </div>
     </section>
   )

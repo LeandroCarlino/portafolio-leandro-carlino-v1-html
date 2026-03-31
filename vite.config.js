@@ -7,6 +7,8 @@ export default defineConfig({
     port: 4200
   },
   build: {
+    target: 'es2015',
+    outDir: 'dist',
     assetsDir: 'assets',
     rollupOptions: {
       output: {
@@ -18,7 +20,7 @@ export default defineConfig({
     minify: 'terser',
     sourcemap: false,
     assetsInlineLimit: 4096,
-    cssCodeSplit: true
+    cssCodeSplit: true,
+    reportCompressedSize: true
   }
 })
-

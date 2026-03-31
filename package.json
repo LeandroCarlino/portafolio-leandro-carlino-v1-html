@@ -1,16 +1,15 @@
 {
   "name": "portafolio-leandro-carlino",
   "type": "module",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "Portafolio de Leandro Carlino",
+  "description": "Portafolio profesional de Leandro Carlino - Frontend Developer",
   "scripts": {
     "dev": "vite",
-    "start": "vite",
     "build": "vite build",
     "preview": "vite preview"
   },
-  "author": "Leandro Matías Carlino Aráoz",
+  "author": "Leandro Carlino",
   "license": "MIT",
   "dependencies": {
     "react": "^18.2.0",
