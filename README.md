@@ -1,33 +1,28 @@
-# Leandro Carlino — Portafolio
+# Portafolio — Leandro Carlino (v1)
 
-Portafolio profesional personal. Frontend Developer especializado en Angular y React.
+First version of my personal frontend developer portfolio, migrated to **React + Vite** with optimized WebP assets.
 
-## Stack
+**Demo:** https://portafolio-leandro-carlino.vercel.app
+
+## Tech Stack
 
 - React 18
 - Vite
-- CSS vanilla (sin frameworks)
-- Dark/Light mode
+- CSS3 & responsive layout
 
-## Desarrollo
+## Development
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Build
+### Production Build
 
 ```bash
 npm run build
 ```
 
-## Deploy
+## License
 
-El sitio se deployea automáticamente en Vercel al pushear a main.
-
-## Contacto
-
-- Email: leandro.ca.98@gmail.com
-- LinkedIn: [/in/leandro-carlino](https://linkedin.com/in/leandro-carlino)
-- GitHub: [@LeandroCarlino](https://github.com/LeandroCarlino)
+MIT
